@@ -14774,7 +14774,12 @@
     "reply_error": null
   },
   "post_mx0ec36m406645": {
-    "status": "posting",
-    "at": "2026-11-29T11:52:00.207Z"
+    "status": "posted",
+    "at": "2026-11-29T11:52:39.195Z",
+    "posted_at": "2026-11-29T11:52:39.195Z",
+    "threads_id": "18113492737913064",
+    "permalink": "https://www.threads.com/@kimura100en/post/DgUw-JAINXy",
+    "reply_id": null,
+    "reply_error": null
   }
 }
