@@ -14653,7 +14653,12 @@
     "error": "Threadsからエラー: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given."
   },
   "post_mx0ec36md88ef2": {
-    "status": "posting",
-    "at": "2026-11-29T05:32:00.229Z"
+    "status": "posted",
+    "at": "2026-11-29T05:32:37.750Z",
+    "posted_at": "2026-11-29T05:32:37.750Z",
+    "threads_id": "17997001766849106",
+    "permalink": "https://www.threads.com/@kimura100en/post/DgUFe8hjo7m",
+    "reply_id": null,
+    "reply_error": null
   }
 }
