@@ -14595,5 +14595,9 @@
     "status": "failed",
     "at": "2026-11-29T02:39:01.489Z",
     "error": "Threadsからエラー: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given."
+  },
+  "post_mx0ec36mdb51d4": {
+    "status": "posting",
+    "at": "2026-11-29T02:43:00.248Z"
   }
 }
