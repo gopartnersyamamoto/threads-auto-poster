@@ -14970,7 +14970,8 @@
     "error": "Threadsからエラー: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given."
   },
   "post_mx39kfqp8a7f48": {
-    "status": "posting",
-    "at": "2026-12-01T07:34:00.340Z"
+    "status": "failed",
+    "at": "2026-12-01T07:34:02.050Z",
+    "error": "Threadsからエラー: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given."
   }
 }
