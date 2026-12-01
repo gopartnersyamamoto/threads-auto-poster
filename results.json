@@ -14853,7 +14853,8 @@
     "reply_error": null
   },
   "post_mx39kfqo770182": {
-    "status": "posting",
-    "at": "2026-12-01T01:22:00.175Z"
+    "status": "failed",
+    "at": "2026-12-01T01:22:01.707Z",
+    "error": "Threadsからエラー: Error validating access token: You cannot access the app till you log in to www.threads.com and follow the instructions given."
   }
 }
