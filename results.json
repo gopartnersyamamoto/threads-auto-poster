@@ -15113,7 +15113,12 @@
     "reply_error": null
   },
   "post_mx7kx9mp8f339c": {
-    "status": "posting",
-    "at": "2026-12-04T01:57:02.109Z"
+    "status": "posted",
+    "at": "2026-12-04T01:57:41.606Z",
+    "posted_at": "2026-12-04T01:57:41.606Z",
+    "threads_id": "18105264206185900",
+    "permalink": "https://www.threads.com/@kimura100en/post/Dggk3XOuShJ",
+    "reply_id": null,
+    "reply_error": null
   }
 }
